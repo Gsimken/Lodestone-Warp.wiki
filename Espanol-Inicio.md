@@ -6,18 +6,18 @@ Bienvenido a la wiki de Lodestone Warps. Esta es la documentacion viva para duen
 
 ## Idiomas
 
-- [English](../Home.md)
-- [Espanol](Inicio.md)
+- [English](Home)
+- [Espanol](Espanol-Inicio)
 
 ## Paginas
 
-- [Instalacion](Instalacion.md)
-- [Configuracion](Configuracion.md)
-- [Comandos](Comandos.md)
-- [Permisos](Permisos.md)
-- [Interfaces](Interfaces.md)
-- [Solucion de problemas](Solucion-de-problemas.md)
-- [Roadmap](../../../ROADMAP.md)
+- [Instalacion](Espanol-Instalacion)
+- [Configuracion](Espanol-Configuracion)
+- [Comandos](Espanol-Comandos)
+- [Permisos](Espanol-Permisos)
+- [Interfaces](Espanol-Interfaces)
+- [Solucion de problemas](Espanol-Solucion-de-problemas)
+- [Roadmap](Roadmap)
 
 ## Resumen Rapido
 

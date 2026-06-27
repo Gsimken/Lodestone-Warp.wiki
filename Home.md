@@ -6,18 +6,18 @@ Welcome to the Lodestone Warps wiki. This is the living documentation for server
 
 ## Languages
 
-- [English](Home.md)
-- [Espanol](es/Inicio.md)
+- [English](Home)
+- [Espanol](Espanol-Inicio)
 
 ## Pages
 
-- [Installation](Installation.md)
-- [Configuration](Configuration.md)
-- [Commands](Commands.md)
-- [Permissions](Permissions.md)
-- [User Interfaces](User-Interfaces.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Roadmap](../../ROADMAP.md)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Commands](Commands)
+- [Permissions](Permissions)
+- [User Interfaces](User-Interfaces)
+- [Troubleshooting](Troubleshooting)
+- [Roadmap](Roadmap)
 
 ## Quick Summary
 
