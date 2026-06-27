@@ -7,7 +7,7 @@ Welcome to the Lodestone Warps wiki. This is the living documentation for server
 ## Languages
 
 - [English](Home)
-- [Espanol](Espanol-Inicio)
+- [Espanol](Inicio)
 
 ## Pages
 

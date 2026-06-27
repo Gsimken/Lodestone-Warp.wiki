@@ -7,7 +7,7 @@ Bienvenido a la wiki de Lodestone Warps. Esta es la documentación viva para due
 ## Idiomas
 
 - [English](Home)
-- [Español](Espanol-Inicio)
+- [Español](Inicio)
 
 ## Páginas
 
