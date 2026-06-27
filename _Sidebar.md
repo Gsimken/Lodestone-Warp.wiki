@@ -12,7 +12,7 @@
 
 ## Español
 
-- [Inicio](Espanol-Inicio)
+- [Inicio](Inicio)
 - [Instalación](es/Instalacion.md)
 - [Configuración](es/Configuracion.md)
 - [Comandos](es/Comandos.md)
