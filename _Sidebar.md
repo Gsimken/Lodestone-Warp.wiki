@@ -10,15 +10,15 @@
 - [User Interfaces](User-Interfaces)
 - [Troubleshooting](Troubleshooting)
 
-## Espanol
+## Español
 
 - [Inicio](Espanol-Inicio)
-- [Instalacion](es/Instalacion.md)
-- [Configuracion](es/Configuracion.md)
+- [Instalación](es/Instalacion.md)
+- [Configuración](es/Configuracion.md)
 - [Comandos](es/Comandos.md)
 - [Permisos](es/Permisos.md)
 - [Interfaces](es/Interfaces.md)
-- [Solucion de problemas](es/Solucion-de-problemas.md)
+- [Solución de problemas](es/Solucion-de-problemas.md)
 
 ## Project
 
