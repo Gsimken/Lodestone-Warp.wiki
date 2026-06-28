@@ -8,6 +8,10 @@ The config is generated on first run:
 config/lodestone_teleport.json
 ```
 
+When an existing config is loaded, Lodestone Warps fills missing options with current defaults and writes the normalized file back to disk.
+
+If Mod Menu is installed on the client, Lodestone Warps also exposes an optional in-game config screen. This edits the local config file only; remote servers keep using their own server-side config.
+
 ## Options
 
 ```json
@@ -18,6 +22,10 @@ config/lodestone_teleport.json
   "crossDimensionMultiplier": 2.0,
   "maxCost": 64,
   "allowCrossDimension": true,
+  "maxLodestonesGlobal": 0,
+  "maxLodestonesPerPlayer": 0,
+  "registerPlacedLodestonesOnlyWhenSneaking": true,
+  "autoRegisterUntrackedLodestones": false,
   "maxDialogDestinations": 24,
   "teleportSourceRange": 8,
   "teleportCastSeconds": 2,
@@ -60,6 +68,38 @@ Multiplier used for cross-dimensional teleports.
 `maxCost`
 
 Maximum final cost. Use `0` for no cap.
+
+## Lodestone Registration
+
+`maxLodestonesGlobal`
+
+Maximum registered Lodestones on the server.
+
+- `0`: unlimited.
+- Positive values cap the whole server network.
+
+`maxLodestonesPerPlayer`
+
+Maximum registered Lodestones owned by each player.
+
+- `0`: unlimited.
+- Players with `lodestone_teleport.bypass_max_warps` ignore this and the global cap.
+
+`registerPlacedLodestonesOnlyWhenSneaking`
+
+Controls automatic registration when placing a Lodestone.
+
+- `true`: only sneak-place registers the Lodestone as a warp.
+- `false`: every placed Lodestone is registered.
+
+`autoRegisterUntrackedLodestones`
+
+Controls what happens when a player right-clicks an unregistered Lodestone with an empty hand.
+
+- `false`: the block stays vanilla and is not registered.
+- `true`: the block is registered on use if the player can create Lodestones and limits allow it.
+
+Even when this option is `false`, a player can sneak-right-click an unregistered Lodestone with an empty hand to register it intentionally, as long as they have create permission and limits allow it.
 
 ## Teleport Rules
 
@@ -149,6 +189,12 @@ For local debugging, `runClient` and `runServer` can simulate permission results
 
 ```powershell
 .\gradlew.bat runClient -Plodestone_teleport.use=true -Plodestone_teleport.rename=false
+```
+
+Example with granular permissions:
+
+```powershell
+.\gradlew.bat runClient -Plodestone_teleport.use=true -Plodestone_teleport.create=false -Plodestone_teleport.bypass_cost=true
 ```
 
 The same flags can also be passed as JVM system properties:

@@ -8,6 +8,10 @@ La configuración se genera en el primer inicio:
 config/lodestone_teleport.json
 ```
 
+Cuando se carga una configuración existente, Lodestone Warps rellena las opciones faltantes con los defaults actuales y vuelve a escribir el archivo normalizado.
+
+Si Mod Menu está instalado en el cliente, Lodestone Warps también muestra una pantalla opcional de configuración dentro del juego. Esta pantalla edita solo la config local; los servidores remotos siguen usando su propia configuración server-side.
+
 ## Ejemplo
 
 ```json
@@ -18,6 +22,10 @@ config/lodestone_teleport.json
   "crossDimensionMultiplier": 2.0,
   "maxCost": 64,
   "allowCrossDimension": true,
+  "maxLodestonesGlobal": 0,
+  "maxLodestonesPerPlayer": 0,
+  "registerPlacedLodestonesOnlyWhenSneaking": true,
+  "autoRegisterUntrackedLodestones": false,
   "maxDialogDestinations": 24,
   "teleportSourceRange": 8,
   "teleportCastSeconds": 2,
@@ -82,6 +90,38 @@ Multiplicador para teleports entre dimensiones.
 `maxCost`
 
 Costo máximo final. Usa `0` para no limitarlo.
+
+## Registro de Lodestones
+
+`maxLodestonesGlobal`
+
+Cantidad maxima de Lodestones registradas en el servidor.
+
+- `0`: ilimitado.
+- Valores positivos limitan toda la red global.
+
+`maxLodestonesPerPlayer`
+
+Cantidad maxima de Lodestones registradas por cada jugador.
+
+- `0`: ilimitado.
+- Jugadores con `lodestone_teleport.bypass_max_warps` ignoran este limite y el limite global.
+
+`registerPlacedLodestonesOnlyWhenSneaking`
+
+Controla el registro automatico al colocar una Lodestone.
+
+- `true`: solo colocar agachado registra la Lodestone como warp.
+- `false`: toda Lodestone colocada se registra.
+
+`autoRegisterUntrackedLodestones`
+
+Controla que pasa cuando un jugador hace click derecho con la mano vacia sobre una Lodestone no registrada.
+
+- `false`: el bloque queda vanilla y no se registra.
+- `true`: el bloque se registra al usarlo si el jugador puede crear Lodestones y los limites lo permiten.
+
+Incluso cuando esta opcion es `false`, un jugador puede hacer click derecho agachado con la mano vacia sobre una Lodestone no registrada para registrarla de forma intencional, siempre que tenga permiso de crear y los limites lo permitan.
 
 ## Reglas de Teleport
 
@@ -163,6 +203,12 @@ Para debug local, `runClient` y `runServer` pueden simular permisos sin LuckPerm
 
 ```powershell
 .\gradlew.bat runClient -Plodestone_teleport.use=true -Plodestone_teleport.rename=false
+```
+
+Ejemplo con permisos granulares:
+
+```powershell
+.\gradlew.bat runClient -Plodestone_teleport.use=true -Plodestone_teleport.create=false -Plodestone_teleport.bypass_cost=true
 ```
 
 También se pueden pasar como system properties de JVM:

@@ -36,11 +36,31 @@ Abrir edición:
 /warp edit <id>
 ```
 
+Desvincular un warp de Lodestone de la red:
+
+```mcfunction
+/warp remove <id>
+```
+
+Alias:
+
+```mcfunction
+/warp unlink <id>
+```
+
+El bloque fisico de Lodestone queda en el mundo. Por defecto, no se volvera a registrar con click normal; usa click derecho agachado con la mano vacia para registrarlo otra vez de forma intencional.
+
 Listar Lodestones registradas:
 
 ```mcfunction
 /warp list
 ```
+
+`/warp list` muestra acciones clicables compactas después de cada entrada:
+
+- `[TP]`: teletransportarse a la Lodestone.
+- `[✎]`: abrir el flujo de renombrado.
+- `[X]`: desvincular el warp y dejar el bloque físico de Lodestone en su lugar.
 
 ## Teleport por Nombre
 
