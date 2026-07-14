@@ -1,6 +1,6 @@
 # Instalación
 
-[English](../Installation.md) | [Español](Espanol-Instalacion)
+[English](Installation) | [Español](es-installation)
 
 **Última actualización:** 2026-07-13
 

@@ -1,6 +1,6 @@
 # User Interfaces
 
-[English](User-Interfaces) | [Español](es/Interfaces.md)
+[English](User-Interfaces) | [Español](es-interfaces)
 
 **Last updated:** 2026-07-13
 

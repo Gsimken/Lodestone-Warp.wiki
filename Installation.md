@@ -1,6 +1,6 @@
 # Installation
 
-[English](Installation) | [Español](es/Instalacion.md)
+[English](Installation) | [Español](es-installation)
 
 **Last updated:** 2026-07-13
 

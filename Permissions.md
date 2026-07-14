@@ -1,6 +1,6 @@
 # Permissions
 
-[English](Permissions) | [Español](es/Permisos.md)
+[English](Permissions) | [Español](es-permissions)
 
 **Last updated:** 2026-07-13
 

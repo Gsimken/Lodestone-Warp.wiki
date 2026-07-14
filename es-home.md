@@ -1,6 +1,6 @@
 # Wiki de Lodestone Warps
 
-[English](Home) | [Español](Inicio)
+[English](Home) | [Español](es-home)
 
 **Última actualización:** 2026-07-13
 
@@ -9,16 +9,16 @@ Bienvenido a la wiki de Lodestone Warps. Esta es la documentación viva para due
 ## Idiomas
 
 - [English](Home)
-- [Español](Inicio)
+- [Español](es-home)
 
 ## Páginas
 
-- [Instalación](Espanol-Instalacion)
-- [Configuración](Espanol-Configuracion)
-- [Comandos](Espanol-Comandos)
-- [Permisos](Espanol-Permisos)
-- [Interfaces](Espanol-Interfaces)
-- [Solución de problemas](Espanol-Solucion-de-problemas)
+- [Instalación](es-installation)
+- [Configuración](es-configuration)
+- [Comandos](es-commands)
+- [Permisos](es-permissions)
+- [Interfaces](es-interfaces)
+- [Solución de problemas](es-troubleshooting)
 - [Roadmap](Roadmap)
 
 ## Resumen Rápido

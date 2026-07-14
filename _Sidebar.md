@@ -12,13 +12,13 @@
 
 ## Español
 
-- [Inicio](Inicio)
-- [Instalación](es/Instalacion.md)
-- [Configuración](es/Configuracion.md)
-- [Comandos](es/Comandos.md)
-- [Permisos](es/Permisos.md)
-- [Interfaces](es/Interfaces.md)
-- [Solución de problemas](es/Solucion-de-problemas.md)
+- [Inicio](es-home)
+- [Instalación](es-installation)
+- [Configuración](es-configuration)
+- [Comandos](es-commands)
+- [Permisos](es-permissions)
+- [Interfaces](es-interfaces)
+- [Solución de problemas](es-troubleshooting)
 
 ## Project
 

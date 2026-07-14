@@ -1,6 +1,6 @@
 # Lodestone Warps Wiki
 
-[English](Home) | [Español](Inicio)
+[English](Home) | [Español](es-home)
 
 **Last updated:** 2026-07-13
 
@@ -9,7 +9,7 @@ Welcome to the Lodestone Warps wiki. This is the living documentation for server
 ## Languages
 
 - [English](Home)
-- [Español](Inicio)
+- [Español](es-home)
 
 ## Pages
 

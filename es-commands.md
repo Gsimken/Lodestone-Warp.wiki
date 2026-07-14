@@ -1,6 +1,6 @@
 # Comandos
 
-[English](../Commands.md) | [Español](Espanol-Comandos)
+[English](Commands) | [Español](es-commands)
 
 **Última actualización:** 2026-07-13
 

@@ -1,6 +1,6 @@
 # Solución de Problemas
 
-[English](../Troubleshooting.md) | [Español](Espanol-Solucion-de-problemas)
+[English](Troubleshooting) | [Español](es-troubleshooting)
 
 **Última actualización:** 2026-07-13
 
